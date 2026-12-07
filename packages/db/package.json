@@ -25,8 +25,8 @@
   "dependencies": {
     "@codeoracle/contracts": "workspace:*",
     "@codeoracle/core-domain": "workspace:*",
-    "drizzle-orm": "^0.45.2",
-    "postgres": "^3.4.5"
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^3.4.10"
   },
   "devDependencies": {
     "drizzle-kit": "^0.31.10",
